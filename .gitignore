@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio / IDEA
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Kotlin
+*.class
+*.log
+
+# Keystore (never commit real keys)
+*.jks
+*.keystore
+
+# OS
+Thumbs.db
